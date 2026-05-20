@@ -1,0 +1,40 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Arquivos de cache/build
+.cache/
+build/
+dist/
+*.egg-info/
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.temp
